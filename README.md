@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="docs/icon.png" alt="橘瓣" width="120" />
 
